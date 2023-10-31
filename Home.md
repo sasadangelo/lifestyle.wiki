@@ -1,1 +1,1 @@
-Welcome to my lifestyle wiki!
+# Welcome to my lifestyle wiki!
