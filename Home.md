@@ -12,7 +12,7 @@ Con il passare degli anni, è facile idealizzare le celebrità del momento, cred
 
 Purtroppo, i social media e Internet amplificano questa condizione, richiedendoci costantemente di dimostrare il nostro valore e nascondendo le nostre debolezze. Ciò ci porta ad evitare di chiedere aiuto, isolandoci ulteriormente e peggiorando la nostra condizione. Accettare se stessi significa comprendere i propri limiti, senza nasconderli, e non aver paura di chiedere aiuto agli altri, accettandolo con umiltà. Questo approccio, a lungo termine, migliora la qualità della nostra vita e la nostra felicità interiore.
 
-L'aspetto fondamentale di questa condizione è che non dobbiamo compiere sforzi per raggiungerla: è semplicemente una caratteristica umana. L'unica cosa necessaria è riconoscerla e accettarla. Tuttavia, non bisogna farsi ingannare: riconoscere e accettare questa condizione non è facile. Ogni giorno dovremo lottare contro il nostro peggior nemico: **l'ego**.
+L'aspetto fondamentale di questa condizione è che non dobbiamo compiere sforzi per raggiungerla: **è semplicemente una caratteristica umana**. L'unica cosa necessaria è riconoscerla e accettarla. Tuttavia, non bisogna farsi ingannare: riconoscere e accettare questa condizione non è facile. Ogni giorno dovremo lottare contro il nostro peggior nemico: **l'ego**.
 
 L'ego è quella malsana sicurezza della propria importanza. È quel bambino petulante che è in ognuno di noi che sceglie il proprio interesse sopra tutto e tutti. È quel bisogno di essere meglio di, più di, riconosciuto per, al di là di ogni ragionevole utilità. Quando la sicurezza di sé diventa arroganza, la decisione diventa ostinatezza e la fiducia nelle proprie abilità diventa impudenza questo è l'ego. 
 
