@@ -14,6 +14,8 @@ Purtroppo, i social media e Internet amplificano questa condizione, richiedendoc
 
 L'aspetto fondamentale di questa condizione è che non dobbiamo compiere sforzi per raggiungerla: **è semplicemente una caratteristica umana**. L'unica cosa necessaria è riconoscerla e accettarla. Tuttavia, non bisogna farsi ingannare: riconoscere e accettare questa condizione non è facile. Ogni giorno dovremo lottare contro il nostro peggior nemico: **l'ego**.
 
-``L'ego è quella malsana sicurezza della propria importanza. È quel bambino petulante che è in ognuno di noi che sceglie il proprio interesse sopra tutto e tutti. È quel bisogno di essere meglio di, più di, riconosciuto per, al di là di ogni ragionevole utilità. Quando la sicurezza di sé diventa arroganza, la decisione diventa ostinatezza e la fiducia nelle proprie abilità diventa impudenza questo è l'ego.``
+<blockquote>
+L'ego è quella malsana sicurezza della propria importanza. È quel bambino petulante che è in ognuno di noi che sceglie il proprio interesse sopra tutto e tutti. È quel bisogno di essere meglio di, più di, riconosciuto per, al di là di ogni ragionevole utilità. Quando la sicurezza di sé diventa arroganza, la decisione diventa ostinatezza e la fiducia nelle proprie abilità diventa impudenza questo è l'ego.
+</blockquote>
 
 Le ricchezze, la fama e il successo a cui aspiriamo sono temporanee, mentre il vero potere risiede nell'umiltà e nella comprensione del prossimo. Queste sono ricchezze durature che rimarranno nei cuori di chi ci ha conosciuto oltre la morte. Chi possiede tali virtù è veramente libero, e l'accettazione di se stessi è il baluardo di questa libertà.
