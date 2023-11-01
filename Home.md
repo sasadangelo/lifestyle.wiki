@@ -4,7 +4,7 @@ In questa pagina condividerò riflessioni sulla crescita individuale, utilizzand
 
 ## Accettare sé stessi: il Seme per la Crescita
 
-La vita di ciascuno di noi si assomiglia a quella di una pianta: **ha bisogno di un seme per crescere**. Allo stesso modo, ognuno di noi richiede un inizio solido, rappresentato dall'**autoaccettazione**, che è essenziale per il nostro sviluppo personale. Questo fondamento interiore, simile a radici robuste, ci sostiene nell'affrontare le sfide con equilibrio e resilienza. Accettare se stessi significa comprendere le proprie paure, incertezze e debolezze senza vergogna.
+La vita di ciascuno di noi si assomiglia a quella di una pianta: **ha bisogno di un seme per crescere**. Allo stesso modo, ognuno di noi richiede un inizio solido, rappresentato dall'**auto accettazione**, che è essenziale per il nostro sviluppo personale. Questo fondamento interiore, simile al buon seme, ci sostiene nell'affrontare le sfide con equilibrio e resilienza. Accettare se stessi significa comprendere le proprie paure, incertezze e debolezze senza vergogna.
 
 Viviamo in un mondo in cui sin da giovani siamo spinti a competere per un futuro migliore, ma questo incessante inseguimento della realizzazione e del riconoscimento ci porta a un costante senso di insoddisfazione. Chi non accetta la propria vulnerabilità può sviluppare un risentimento verso le proprie debolezze, considerandole come ostacoli all'ideale di perfezione. Tuttavia, proprio queste fragilità ci rendono unici ed umani.
 
