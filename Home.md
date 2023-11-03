@@ -20,7 +20,7 @@ L'ego è quella malsana sicurezza della propria importanza. È quel bambino petu
 
 Le ricchezze, la fama e il successo a cui aspiriamo sono temporanee, mentre il vero potere risiede nell'umiltà, nella semplicità e nella comprensione del prossimo. Queste sono ricchezze durature che rimarranno nei cuori di chi ci ha conosciuto oltre la morte. Chi possiede tali virtù è veramente libero, e l'accettazione di se stessi è il baluardo di questa libertà.
 
-## La Forza delle Relazioni e delle Avversità nella nostra Crescit
+## La Forza delle Relazioni e delle Avversità nella nostra Crescita
 
 Se paragoniamo la crescita personale al processo di evoluzione di una pianta, il seme di questa crescita è rappresentato dall'accettazione di sé e dal benessere individuale. Tuttavia, da solo, questo seme non può crescere senza un terreno fertile e dell'acqua che lo nutre. 
 
