@@ -24,6 +24,8 @@ Le ricchezze, la fama e il successo a cui aspiriamo sono temporanee, mentre il v
 
 ## La Forza delle Relazioni: il Terreno per la Crescita
 
+![La Forza delle Relazioni](docs/img/relazioni-interpersonali.jpg)
+
 Paragonare il percorso della crescita personale a quello di far sbocciare una pianta svela uno schema affascinante: il seme di questa crescita risiede nell'accettazione di sé e nel benessere interiore, ma senza un terreno fertile, questo seme rimane sterile. 
 
 Questo terreno vitale è rappresentato dalle relazioni che intessiamo con chi ci circonda, un elemento fondamentale per il nostro sviluppo individuale. In un mondo interconnesso, le relazioni costruttive si pongono come il nutrimento essenziale per far crescere il seme del nostro essere. 
