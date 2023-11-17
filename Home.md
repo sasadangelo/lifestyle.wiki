@@ -54,6 +54,8 @@ L'acqua delle avversità è l'elemento che dà vita al nostro seme interiore e a
 
 ## Tranquillità dell'Animo: Il Tronco della Nostra Crescita
 
+![Tronco della Vita](docs/img/tronco-vita.jpeg)
+
 Come il tronco robusto di una pianta sostiene il suo peso e resiste alle tempeste, così anche una vita sana richiede un'anima in grado di affrontare con serenità non solo le sfide esterne ma anche i turbamenti interiori, spesso più complessi da gestire.
 
 Riflettendo in modo oggettivo sul nostro passato, emergono momenti in cui paure, incertezze e dubbi hanno influenzato il corso della nostra esistenza, limitando azioni, decisioni cruciali e il perseguimento dei nostri obiettivi. Queste emozioni interiori, oscure e contraddittorie, spesso sfuggono alla nostra comprensione, generando effetti misteriosi sulla nostra vita.
