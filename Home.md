@@ -40,6 +40,8 @@ Il terreno delle relazioni è molto più di un semplice contesto per la crescita
 
 ## Le Tempeste della Vita: Acqua Vitale per la Crescita
 
+![Acqua della Vita](docs/img/acqua-vita.jpeg)
+
 Proprio come l'acqua è vitale per far sbocciare il seme piantato nella terra, le avversità mettono alla prova sia noi stessi che le nostre relazioni. Spesso ci troviamo a chiederci: **Perché proprio a me?** Tuttavia, sono proprio queste difficoltà che ci offrono l'opportunità di metterci alla prova, di superare i limiti e crescere. Superare le avversità diventa così il mezzo attraverso cui la nostra crescita personale prende forma. Riflettendo sul passato, ogni volta che abbiamo affrontato una sfida, grande o piccola, abbiamo notato una crescita interiore, emergendo come individui migliori.
 
 La necessità di affrontare e superare le difficoltà dovrebbe diventare una sfida da abbracciare con determinazione e coraggio. Oltre questi ostacoli, si cela sempre una versione migliore di noi stessi, pronta a emergere e svilupparsi. Il valore non risiede solo nel superare gli ostacoli, ma nel coraggio e nella resilienza dimostrati nel tentativo.
