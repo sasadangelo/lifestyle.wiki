@@ -60,16 +60,16 @@ Come il tronco robusto di una pianta sostiene il suo peso e resiste alle tempest
 
 Molto spesso, infatti, il problema non risiede negli eventi esterni in sé, ma nella nostra reazione ad essi. Gli avvenimenti della vita possono generare flussi di emozioni e pensieri che, se non affrontati con saggezza, possono danneggiarci più delle stesse sfide esterne.
 
-Ad esempio, riflettendo in modo oggettivo sul nostro passato, emergono momenti in cui paure, incertezze e dubbi hanno influenzato il corso della nostra esistenza, limitando azioni, decisioni cruciali e il perseguimento dei nostri obiettivi. Queste emozioni interiori, oscure e contraddittorie, spesso sfuggono alla nostra comprensione, generando effetti deleteri sulla nostra vita.
+* Ad esempio, riflettendo in modo oggettivo sul nostro passato, emergono momenti in cui paure, incertezze e dubbi hanno influenzato il corso della nostra esistenza, limitando azioni, decisioni cruciali e il perseguimento dei nostri obiettivi. Queste emozioni interiori, oscure e contraddittorie, spesso sfuggono alla nostra comprensione, generando effetti deleteri sulla nostra vita.
 
-Forse hai sperimentato momenti in cui hai rimuginato sul passato, provando rimorso per azioni non compiute, torti subiti o inflitti, o per cose che avresti potuto gestire in modo migliore. Allo stesso modo, potresti aver provato ansia pensando al futuro, incerto e ignoto. Troppo spesso, viviamo in bilico tra il passato e il futuro, incapaci di godere appieno del momento presente.
+* Forse hai sperimentato momenti in cui hai rimuginato sul passato, provando rimorso per azioni non compiute, torti subiti o inflitti, o per cose che avresti potuto gestire in modo migliore. Allo stesso modo, potresti aver provato ansia pensando al futuro, incerto e ignoto. Troppo spesso, viviamo in bilico tra il passato e il futuro, incapaci di godere appieno del momento presente.
 
-Porsi obiettivi senza valutarne adeguatamente le proprie capacità genera frustrazione, alimentando un persistente senso di irrealizzazione. Il costante cambiare di propositi in base all'umore e alle mode ci fa sentire come bandiere al vento, senza una direzione certa.
+* Porsi obiettivi senza valutarne adeguatamente le proprie capacità genera frustrazione, alimentando un persistente senso di irrealizzazione. Il costante cambiare di propositi in base all'umore e alle mode ci fa sentire come bandiere al vento, senza una direzione certa.
 
-Quando intraprendiamo relazioni che superano la nostra capacità di gestione, la mente inizia a generare un flusso incessante di pensieri pieni di "se" e "ma", destabilizzandoci e creandoci seri problemi.
+* Quando intraprendiamo relazioni che superano la nostra capacità di gestione, la mente inizia a generare un flusso incessante di pensieri pieni di "se" e "ma", destabilizzandoci e creandoci seri problemi.
 
-Coinvolgerci in mille attività, spesso senza consapevolezza del loro significato o della loro reale importanza, può portare a una dispersione delle energie senza mai un risultato chiaro.
+* Coinvolgerci in mille attività, spesso senza consapevolezza del loro significato o della loro reale importanza, può portare a una dispersione delle energie senza mai un risultato chiaro.
 
-Concentrarsi maggiormente su ciò che non possediamo anziché apprezzare ciò che abbiamo già può privarci della gioia delle piccole cose.
+* Concentrarsi maggiormente su ciò che non possediamo anziché apprezzare ciò che abbiamo già può privarci della gioia delle piccole cose.
 
-Coltivare un'animo mite e tranquillo è fondamentale per mantenere l'equilibrio e affrontare con determinazione le tempeste interiori, consentendo alla pianta della nostra vita di crescere forte e rigogliosa.
+Se ti riconosci in una delle situazioni sopra elencate, probabilmente concorderai che coltivare un'animo mite e tranquillo è fondamentale per mantenere l'equilibrio e affrontare con determinazione le tempeste interiori, consentendo alla pianta della nostra vita di crescere forte e rigogliosa.
