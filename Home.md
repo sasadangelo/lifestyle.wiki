@@ -60,7 +60,9 @@ Come il tronco robusto di una pianta sostiene il suo peso e resiste alle tempest
 
 Molto spesso, infatti, il problema non risiede negli eventi esterni in sé, ma nella nostra reazione ad essi. Gli avvenimenti della vita possono generare flussi di emozioni e pensieri che, se non affrontati con saggezza, possono danneggiarci più delle stesse sfide esterne.
 
-* Ad esempio, riflettendo in modo oggettivo sul nostro passato, emergono momenti in cui paure, incertezze e dubbi hanno influenzato il corso della nostra esistenza, limitando azioni, decisioni cruciali e il perseguimento dei nostri obiettivi. Queste emozioni interiori, oscure e contraddittorie, spesso sfuggono alla nostra comprensione, generando effetti deleteri sulla nostra vita.
+Ci sono molte situazioni in cui questo flusso di emozioni e pensieri possono emergere.
+
+* Riflettendo sul nostro passato, emergono momenti in cui paure, incertezze e dubbi hanno influenzato il corso della nostra esistenza, limitando azioni, decisioni cruciali e il perseguimento dei nostri obiettivi. Queste emozioni interiori, oscure e contraddittorie, spesso sfuggono alla nostra comprensione, generando effetti deleteri sulla nostra vita.
 
 * Forse hai sperimentato momenti in cui hai rimuginato sul passato, provando rimorso per azioni non compiute, torti subiti o inflitti, o per cose che avresti potuto gestire in modo migliore. Allo stesso modo, potresti aver provato ansia pensando al futuro, incerto e ignoto. Troppo spesso, viviamo in bilico tra il passato e il futuro, incapaci di godere appieno del momento presente.
 
