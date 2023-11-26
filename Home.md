@@ -74,4 +74,6 @@ Ci sono molte situazioni in cui questo flusso di emozioni e pensieri possono eme
 
 * Concentrarsi maggiormente su ciò che non possediamo anziché apprezzare ciò che abbiamo già può privarci della gioia delle piccole cose.
 
+* Ti sarà sicuramente capitato di reagire agli eventi abbandonandoti alla rabbia. Ci sono persone che si abituano così tanto alla rabbia che spesso diventano incapaci a controllarla. Lo stato di rabbia è una condizione subottimale per il nostro animo perché impedisce di prendere decisioni giuste e consapevoli, inducendoci a a comportamenti impulsivi che sul lungo termine ci dannegeranno.
+
 Se ti riconosci in una delle situazioni sopra elencate, probabilmente concorderai che coltivare un'animo mite e tranquillo è fondamentale per mantenere l'equilibrio e affrontare con determinazione le tempeste interiori, consentendo alla pianta della nostra vita di crescere forte e rigogliosa.
