@@ -52,7 +52,9 @@ Quando proviamo dolore per empatia verso il patimento altrui, la consolazione si
 
 Il dolore derivante dalla consapevolezza di aver inflitto sofferenza a qualcuno è un altro passo cruciale per la crescita personale. In questo caso, il dolore diventa un catalizzatore per comprendere l'errore, migliorarsi e porvi rimedio. Questo processo richiede una notevole dose di umiltà, poiché si rende necessario mettere da parte l'ego e l'orgoglio che spesso ci impediscono di riconoscere i nostri errori.
 
-L'orgoglio, in particolare, può diventare un ostacolo significativo al nostro sviluppo emotivo e spirituale. Ancora una volta l'ego e l'orgoglio sono nemici che ci distanziano dalla comprensione degli altri e dal giudizio accurato delle nostre azioni. Un esempio illuminante è il confronto tra Pietro e Giuda nei racconti del Vangelo: entrambi hanno commesso errori nei confronti di Gesù, ma mentre Pietro, attraverso il dolore, prende consapevolezza del suo errore e cerca di rimediare, l'orgoglio di Giuda gli impedisce di riconoscerlo, conducendolo a un tragico destino.
+L'orgoglio, in particolare, può diventare un ostacolo significativo al nostro sviluppo emotivo e spirituale. Ancora una volta l'ego e l'orgoglio sono nemici che ci distanziano dalla comprensione degli altri e dal giudizio accurato delle nostre azioni. 
+
+Un esempio illuminante è il confronto tra Pietro e Giuda nei racconti del Vangelo: entrambi hanno commesso errori nei confronti di Gesù, ma mentre Pietro, attraverso il dolore, prende consapevolezza del suo errore e cerca di rimediare, l'orgoglio di Giuda gli impedisce di riconoscerlo, conducendolo a un tragico destino.
 
 ## Le Tempeste della Vita: Acqua Vitale per la Crescita
 
