@@ -40,7 +40,7 @@ Il terreno delle relazioni è molto più di un semplice contesto per la crescita
 
 ## L'Empatia: il Fondamento per Relazioni Forti 
 
-![L'Empatia: il Fondamento per Relazioni Forti](docs/img/emptatia.jpeg)
+![L'Empatia: il Fondamento per Relazioni Forti](docs/img/empatia.jpeg)
 
 Se la costruzione di Relazioni Forti è il terreno fertile per la crescita del seme della nostra vita, la preparazione di questo terreno avviene solo attraverso l'empatia verso il prossimo. Avere empatia per il prossimo significa comprendere il suo punto di vista, essere in grado di mettersi nei suoi panni, capire il dolore che lo affligge e aiutarlo a porvi rimedio.
 
