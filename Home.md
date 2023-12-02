@@ -30,7 +30,7 @@ Paragonare il percorso della crescita personale a quello di far sbocciare una pi
 
 Questo terreno vitale è rappresentato dalle relazioni che intessiamo con chi ci circonda, un elemento fondamentale per il nostro sviluppo individuale. In un mondo interconnesso, le relazioni costruttive si pongono come il nutrimento essenziale per far crescere il seme del nostro essere. 
 
-Vivendo in un mondo sempre più interconnesso, le relazioni svolgono un ruolo fondamentale nel plasmare la nostra crescita. Avere la capacità di comprendere il dolore altrui e costruire legami autentici non solo crea un ambiente fertile per la nostra crescita, ma si traduce in un terreno solido su cui poggiare tutta la nostra evoluzione come individuo.
+Avere la capacità di comprendere il dolore altrui e costruire legami autentici non solo crea un ambiente fertile per la nostra crescita, ma si traduce in un terreno solido su cui poggiare tutta la nostra evoluzione come individuo. 
 
 La scelta accurata delle persone con cui costruiamo relazioni diventa cruciale. Oltre all'autenticità e al significato, le relazioni devono portare un valore intrinseco. Quando ci impegniamo in relazioni significative, non solo doniamo una parte di noi agli altri, ma riceviamo anche una parte di loro. Questo scambio reciproco deve essere un nutrimento positivo, un'esperienza che contribuisce alla nostra crescita e non ci danneggia. La selezione attenta delle persone con cui condividiamo la nostra vita diventa, quindi, un atto di cura per il nostro terreno interpersonale.
 
