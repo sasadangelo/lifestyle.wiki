@@ -95,3 +95,15 @@ Ci sono molte situazioni in cui questo flusso di emozioni e pensieri possono eme
 * Ti sarà sicuramente capitato di reagire agli eventi abbandonandoti alla rabbia. Ci sono persone che si abituano così tanto alla rabbia che spesso diventano incapaci a controllarla. Lo stato di rabbia è una condizione subottimale per il nostro animo perché impedisce di prendere decisioni giuste e consapevoli, inducendoci a a comportamenti impulsivi che sul lungo termine ci dannegeranno.
 
 Se ti riconosci in una delle situazioni sopra elencate, probabilmente concorderai che coltivare un'animo mite e tranquillo è fondamentale per mantenere l'equilibrio e affrontare con determinazione le tempeste interiori, consentendo alla pianta della nostra vita di crescere forte e rigogliosa.
+
+## Giustizia: La Forza Silente che Sostiene il Ramo della Vita
+
+La giustizia, primo grande ramo del nostro albero della vita, è la la capacità di discernere il bene dal male e di compiere scelte informate e ponderate. Essa è la forza silente che reggerà altri rami più piccoli, foglie e fiori della nostra esistenza.
+
+Da bambini, apprendiamo la distinzione tra giusto e ingiusto e spesso desideriamo correggere le ingiustizie che percepiamo. Tuttavia, con il tempo, la consapevolezza di ciò che è ingiusto può sfumare, e il desiderio di cambiamento può affievolirsi. Chi, invece, mantiene viva la fiamma della giustizia, sente il bisogno e la responsabilità di migliorare il mondo in cui vive, compiendo azioni concrete per sé e per gli altri.
+
+La consapevolezza di ciò che è giusto non deve cedere alla rassegnazione o all'abitudine all'ingiustizia. L'ego, il nostro peggior nemico, può suggerire scorciatoie per il proprio tornaconto, scoraggiando l'impegno in percorsi tortuosi e difficili. Combattere la rassegnazione, l'inerzia dell'abitudine e l'ego è una maratona, non una gara di velocità.
+
+La forza motivante di chi ricerca la giustizia va tuttavia gestita con saggezza. Evitare che diventi un impulso irrazionale è cruciale per evitare estremismi e ostacoli al cambiamento desiderato. Il desiderio di migliorare il mondo può manifestarsi anche nelle azioni quotidiane, correggendo piccole ingiustizie nell'ambito personale. La consapevolezza di compiere piccoli miracoli, anche se apparentemente insignificanti, arricchisce il proprio essere e coltiva una generosa disponibilità verso gli altri.
+
+Anche qui il grande nemico è l'ego, che spinge alla rassegnazione di fronte all'ingiustizia persistente, promuovendo l'abitudine a un mondo che funziona in modo sbagliato. Combatti la tentazione di scelte rapide e agevoli, poiché la vera ricompensa arriva dalla persistenza, dalla lotta costante contro la rassegnazione e l'ego. In questa maratona per la giustizia, la consapevolezza e la perseveranza saranno le tue guide, portandoti a un benessere interiore che va al di là del traguardo.
