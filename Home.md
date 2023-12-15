@@ -96,7 +96,7 @@ Ci sono molte situazioni in cui questo flusso di emozioni e pensieri possono eme
 
 Se ti riconosci in una delle situazioni sopra elencate, probabilmente concorderai che coltivare un'animo mite e tranquillo è fondamentale per mantenere l'equilibrio e affrontare con determinazione le tempeste interiori, consentendo alla pianta della nostra vita di crescere forte e rigogliosa.
 
-## Giustizia: La Forza Silente che Sostiene il Ramo della Vita
+## Giustizia e Consapevolezza: La Forze Silenti che sostengono il Ramo della Saggezza
 
 ![Giustizia e Saggezza](docs/img/giustizia.jpeg)
 
