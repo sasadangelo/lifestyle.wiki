@@ -98,6 +98,8 @@ Se ti riconosci in una delle situazioni sopra elencate, probabilmente concordera
 
 ## Giustizia: La Forza Silente che Sostiene il Ramo della Vita
 
+![Giustizia e Saggezza](docs/img/giustizia.jpeg)
+
 La giustizia, primo grande ramo del nostro albero della vita, è la la capacità di discernere il bene dal male e di compiere scelte informate e ponderate. Essa è la forza silente che reggerà altri rami più piccoli, foglie e fiori della nostra esistenza.
 
 Da bambini, apprendiamo la distinzione tra giusto e ingiusto e spesso desideriamo correggere le ingiustizie che percepiamo. Tuttavia, con il tempo, la consapevolezza di ciò che è ingiusto può sfumare, e il desiderio di cambiamento può affievolirsi. Chi, invece, mantiene viva la fiamma della giustizia, sente il bisogno e la responsabilità di migliorare il mondo in cui vive, compiendo azioni concrete per sé e per gli altri.
